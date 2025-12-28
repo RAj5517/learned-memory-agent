@@ -1,0 +1,26 @@
+{
+  "name": "flowbite-learned-memory",
+  "version": "1.0.0",
+  "description": "Learned Memory System for AI Document Automation",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "demo": "npm run build && node dist/demo.js",
+    "demo:assignment": "npm run build && node dist/demo-assignment.js",
+    "dev": "ts-node src/demo.ts"
+  },
+  "keywords": ["ai", "memory", "invoice", "automation"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "uuid": "^9.0.1"
+  },
+  "devDependencies": {
+    "@types/node": "^20.10.5",
+    "@types/uuid": "^9.0.7",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.3.3"
+  }
+}
+

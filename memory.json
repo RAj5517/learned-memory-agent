@@ -1,0 +1,38 @@
+[
+  {
+    "id": "aaddea0b-7c0d-4d05-986f-0c68eff74b08",
+    "type": "vendor",
+    "vendor_name": "Supplier GmbH",
+    "data": "{\"id\":\"aaddea0b-7c0d-4d05-986f-0c68eff74b08\",\"vendorName\":\"Supplier GmbH\",\"field\":\"serviceDate\",\"pattern\":\"leistungsdatum\",\"mappedValue\":\"2024-01-10\",\"confidence\":0.7,\"usageCount\":1,\"lastUsed\":\"2025-12-28T16:02:08.784Z\",\"createdAt\":\"2025-12-28T16:02:08.784Z\",\"metadata\":{\"reason\":\"Leistungsdatum field maps to serviceDate for Supplier GmbH\",\"fullFieldPath\":\"serviceDate\"}}",
+    "confidence": 0.7,
+    "usage_count": 1,
+    "success_count": 0,
+    "last_used": "2025-12-28T16:02:08.784Z",
+    "created_at": "2025-12-28T16:02:08.784Z",
+    "metadata": "{\"reason\":\"Leistungsdatum field maps to serviceDate for Supplier GmbH\",\"fullFieldPath\":\"serviceDate\"}"
+  },
+  {
+    "id": "1b8d100b-ea62-4963-93c7-9685830a25fc",
+    "type": "vendor",
+    "vendor_name": "Parts AG",
+    "data": "{\"id\":\"1b8d100b-ea62-4963-93c7-9685830a25fc\",\"vendorName\":\"Parts AG\",\"field\":\"taxAmount\",\"pattern\":\"mwst. inkl\",\"mappedValue\":656.5,\"confidence\":0.7,\"usageCount\":1,\"lastUsed\":\"2025-12-28T16:02:08.787Z\",\"createdAt\":\"2025-12-28T16:02:08.787Z\",\"metadata\":{\"reason\":\"VAT included in price, needs to be extracted\",\"fullFieldPath\":\"taxAmount\"}}",
+    "confidence": 0.7,
+    "usage_count": 1,
+    "success_count": 0,
+    "last_used": "2025-12-28T16:02:08.787Z",
+    "created_at": "2025-12-28T16:02:08.787Z",
+    "metadata": "{\"reason\":\"VAT included in price, needs to be extracted\",\"fullFieldPath\":\"taxAmount\"}"
+  },
+  {
+    "id": "90978561-f985-4d40-add3-d8bcceedb1ae",
+    "type": "vendor",
+    "vendor_name": "Freight & Co",
+    "data": "{\"id\":\"90978561-f985-4d40-add3-d8bcceedb1ae\",\"vendorName\":\"Freight & Co\",\"field\":\"sku\",\"pattern\":\"seefracht\",\"mappedValue\":\"FREIGHT\",\"confidence\":0.7,\"usageCount\":1,\"lastUsed\":\"2025-12-28T16:02:08.790Z\",\"createdAt\":\"2025-12-28T16:02:08.790Z\",\"metadata\":{\"reason\":\"Seefracht/Shipping descriptions map to SKU FREIGHT\",\"fullFieldPath\":\"lineItems[0].sku\"}}",
+    "confidence": 0.7,
+    "usage_count": 1,
+    "success_count": 0,
+    "last_used": "2025-12-28T16:02:08.790Z",
+    "created_at": "2025-12-28T16:02:08.790Z",
+    "metadata": "{\"reason\":\"Seefracht/Shipping descriptions map to SKU FREIGHT\",\"fullFieldPath\":\"lineItems[0].sku\"}"
+  }
+]

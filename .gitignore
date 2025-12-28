@@ -1,0 +1,12 @@
+node_modules/
+dist/
+*.db
+*.sqlite
+*.sqlite3
+.env
+*.log
+.DS_Store
+*.mp4
+*.avi
+*.mov
+
